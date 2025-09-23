@@ -9,7 +9,6 @@ public class ArrayDefinition {
         System.out.println("Размер массива ages равен: " + ages.length);
         System.out.println("Размер массива surnames равен: " + surnames.length);
         System.out.println("Размер массива prices равен: " + prices.length);
-
         String[] names = new String[4];
         names[0] = "James Gosling";
         names[1] = "Joshua Bloch";
